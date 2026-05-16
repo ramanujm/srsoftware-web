@@ -1,0 +1,24 @@
+.login-page {
+  background-color: #f4f6fb;
+}
+
+.login-card {
+  width: min(100%, 420px);
+  border: none;
+  border-radius: 1.25rem;
+}
+
+.login-card .card-body {
+  background-color: #ffffff;
+}
+
+.btn-primary {
+  min-height: 48px;
+  font-weight: 600;
+}
+
+@media (max-width: 575.98px) {
+  .login-card {
+    margin: 0 1rem;
+  }
+}
